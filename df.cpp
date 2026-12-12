@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-
+//Divides string based on seperator
 vector <string> divider(string s,char sep){
     string temp="";
     vector <string> res;
@@ -19,6 +19,7 @@ vector <string> divider(string s,char sep){
     if(temp!="") res.push_back(temp);
     return res;
 }
+
 
 
 class Dataframe{
@@ -129,6 +130,12 @@ class Dataframe{
             head.erase(col);
             
         }
+
+    }
+
+    // Querying dataframe, returning new df according to query 
+    Dataframe operator[](string s){
+
     }
 
 
